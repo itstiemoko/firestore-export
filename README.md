@@ -108,9 +108,6 @@ const BATCH_SIZE = 500; // Adjust based on document size
 
 ## Memory Usage
 
-- **Old approach**: O(n) - Memory usage grows with collection size
-- **This script**: O(1) - Constant memory usage regardless of collection size
-
 The script can handle:
 - ✅ 10k-50k documents: Works perfectly
 - ✅ 100k+ documents: No memory pressure
